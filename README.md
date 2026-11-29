@@ -16,7 +16,7 @@ Completed **200+ coding problems** in my previous DSA journey. Now starting agai
 - Learn optimized approaches.
 - Stay consistent and interview-ready.
 
-> **Season 1: 250+ Problems Solved.**
+> **Season 1: 200+ Problems Solved.**
 >
 > **Season 2: Back to Basics. Ready for More!** 💪
 
